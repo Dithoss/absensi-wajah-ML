@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+scikit-learn
+scipy
+insightface
+onnxruntime-gpu
+PyYAML
+python-dotenv
+sqlalchemy

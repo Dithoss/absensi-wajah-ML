@@ -1,0 +1,12 @@
+office:
+  lat: -7.862171
+  lon: 112.59008
+  radius_m: 100
+
+threshold:
+  match: 0.75
+  live: 0.70
+
+model:
+  gallery_path: data/models/gallery.npy
+  index_path: data/models/gallery_index.json
